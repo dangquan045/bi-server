@@ -1,0 +1,15 @@
+image: registry.gitlab.com/elsacorp/infrastructure/kube-helm/master/ci:latest
+
+variables:
+  PROJECT: backend-vn-website
+  PROJECT_PATH: argocd-apps/services/web/backend-vn-website
+
+stages:
+  - build
+  - patch
+
+include:
+  - project: "elsacorp/infrastructure/ci-templates"
+    file:
+      - build-image.yaml
+      - patch.yaml

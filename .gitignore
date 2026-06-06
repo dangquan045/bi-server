@@ -1,0 +1,14 @@
+**/__pycache__/*
+/.idea/
+/.env
+/tools/build.sh
+venv
+.vscode
+local.env
+./**/__pycache__/
+./**/*.pyo
+./**/*.pyc
+.DS_Store
+rds-combined-ca-bundle.pem
+*/**/.cpython-39.pyc
+/src/models/zohocrm_oauthtokens.json

@@ -1,0 +1,74 @@
+[tool.poetry]
+name = "backend-vn-website"
+version = "1.0.0"
+description = ""
+authors = ["Lam Tran <lam@elsanow.io>"]
+packages = [
+    { include="src", from="." },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.13"  # pymongo 4.x requires Python >=3.9
+fastapi = "0.101.1"
+uvicorn = "^0.15.0"
+sentry-sdk = "^1.5.6"
+aiofiles = "^0.7.0"
+sentry-asgi = "^0.2.0"
+aiohttp = "^3.8.0"
+boto3 = "^1.20.2"
+botocore = "^1.23.2"
+arrow = "^1.2.1"
+greenlet = "^1.1.2"
+starlette-context = "^0.3.3"
+redis = "^4.0.2"
+cached-property = "^1.5.2"
+python-multipart = "^0.0.5"
+requests = "^2.26.0"
+pynamodb = "^5.1.0"
+pymongo = {extras = ["srv"], version = "^4.0"}  # upgraded to 4.x to allow dnspython>=2 (needed by email-validator)
+motor = "^3.7.1"  # upgrade to motor 3.x so it supports pymongo 4
+asyncio = "^3.4.3"
+PyJWT = "^2.3.0"
+flower = "^1.0.0"
+aioify = "^0.4.0"
+ws4py = "^0.5.1"
+Django = "^4.0.4"
+cryptography = "^37.0.4"
+alembic = "^1.8.1"
+more-itertools = "^8.14.0"
+SQLAlchemy-Searchable = "^1.4.1"
+pendulum = "^2.1.2"
+ujson = "^5.5.0"
+tinydb = "^4.7.0"
+pycryptodome = "^3.15.0"
+sendgrid = "^6.9.7"
+jinja2 = "^3.1.2"
+pymysql = "^1.0.3"
+apscheduler = "^3.10.1"
+mysql-connector-python = "^8.0.33"
+psycopg2-binary = "^2.9.6"
+facebook-business = "^23.0.0"
+backoff = "^2.2.1"
+google-api-python-client = "^2.33.0"
+google-auth = "^2.30.0"
+google-ads = "^29.2.0"  # specify at least 25.x to ensure protobuf>=5 compatibility
+opentelemetry-distro = "0.53b0"
+opentelemetry-exporter-otlp = "1.32.0"
+opentelemetry-instrumentation = "0.53b0"
+opentelemetry-instrumentation-logging = "0.53b0"
+opentelemetry-instrumentation-asgi = "0.53b0"
+tortoise-orm = "*"
+opentelemetry-instrumentation-fastapi = "^0.53b0"
+opentelemetry-instrumentation-requests = "^0.53b0"
+opentelemetry-instrumentation-botocore = "^0.53b0"
+email-validator = "^2.3.0"
+
+[tool.poetry.dev-dependencies]
+autopep8 = "^1.6.0"
+
+[tool.poetry.scripts]
+insert_accounts = "src.tasks.cron:insert_accounts"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

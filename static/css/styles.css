@@ -1,0 +1,82 @@
+body {
+  font-family: Nunito, sans-serif;
+  font-size: 16px;
+}
+.container {
+  padding: 30px 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: green;
+}
+
+td input[type="text"],
+.editing .value:not(.key-name),
+td .btn-submit,
+td .btn-cancel,
+.editing td .btn-edit,
+.editing td .btn-delete {
+  display: none;
+}
+
+.btn {
+  margin: 0 5px;
+}
+
+thead tr {
+  background: green;
+  color: white;
+  font-size: 1.125rem;
+}
+.table td, .table th  {
+  vertical-align: middle;
+}
+
+.btn-success {
+  background: green;
+  border-color: green;
+}
+
+.btn-add-new {
+  font-size: 1.125rem;
+}
+
+td input[type="text"] {
+  padding: 2px 5px;
+  border-radius: 2px;
+  margin-right: 5px;
+  border: 1px solid #6c757d;
+  outline: none;
+}
+td input[type="text"]:focus {
+  border: 2px solid green;
+  border-radius: 2px;
+}
+
+.editing td input[type="text"],
+.editing td .btn-submit,
+.editing td .btn-cancel {
+  display: inline-block;
+}
+
+.editing td input[name="key_name"] {
+  display: none !important;
+}
+
+.alert {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 6px 20px;
+  color: #fff;
+  width: 100%;
+  text-align: center;
+}
+.alert.success {
+  background: #13a313;
+}
+.alert.error {
+  background: #f52828;
+}
